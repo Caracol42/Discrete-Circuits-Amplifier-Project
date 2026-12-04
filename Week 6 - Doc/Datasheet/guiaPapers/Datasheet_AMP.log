@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.9.8)  18 NOV 2026 22:13
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.9.8)  25 NOV 2026 12:39
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -688,44 +688,78 @@ Underfull \hbox (badness 4279) in paragraph at lines 309--310
 []|\T1/cmr/m/n/9 Limits gate cur-rent and im-proves
  []
 
-[2 <./fig/Esquematico.jpg>] [3] [4] (Datasheet_AMP.aux)
+[2 <./fig/Esquematico.jpg>]
+<fig/01_Frequency_Response.png, id=27, 511.4307pt x 306.6657pt>
+File: fig/01_Frequency_Response.png Graphic file (type png)
+<use fig/01_Frequency_Response.png>
+Package pdftex.def Info: fig/01_Frequency_Response.png  used on input line 424.
+
+(pdftex.def)             Requested size: 387.30254pt x 232.24477pt.
+<fig/02_Gain_vs_Volume.png, id=29, 511.1898pt x 308.8338pt>
+File: fig/02_Gain_vs_Volume.png Graphic file (type png)
+<use fig/02_Gain_vs_Volume.png>
+Package pdftex.def Info: fig/02_Gain_vs_Volume.png  used on input line 437.
+(pdftex.def)             Requested size: 387.30254pt x 233.98569pt.
+<fig/03_THD_vs_Volume.png, id=30, 511.1898pt x 308.8338pt>
+File: fig/03_THD_vs_Volume.png Graphic file (type png)
+<use fig/03_THD_vs_Volume.png>
+Package pdftex.def Info: fig/03_THD_vs_Volume.png  used on input line 450.
+(pdftex.def)             Requested size: 387.30254pt x 233.98569pt.
+<fig/04_THD_vs_Output_Power.png, id=31, 511.1898pt x 308.8338pt>
+File: fig/04_THD_vs_Output_Power.png Graphic file (type png)
+<use fig/04_THD_vs_Output_Power.png>
+Package pdftex.def Info: fig/04_THD_vs_Output_Power.png  used on input line 463
+.
+(pdftex.def)             Requested size: 387.30254pt x 233.98569pt.
+<fig/05_SNR_vs_Output_Power.png, id=32, 511.1898pt x 308.8338pt>
+File: fig/05_SNR_vs_Output_Power.png Graphic file (type png)
+<use fig/05_SNR_vs_Output_Power.png>
+Package pdftex.def Info: fig/05_SNR_vs_Output_Power.png  used on input line 476
+.
+(pdftex.def)             Requested size: 387.30254pt x 233.98569pt.
+ [3] [4 <./fig/01_Frequency_Response.png> <./fig/02_Gain_vs_Volume.png>] [5 <./
+fig/03_THD_vs_Volume.png> <./fig/04_THD_vs_Output_Power.png>] [6 <./fig/05_SNR_
+vs_Output_Power.png>] (Datasheet_AMP.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-08-10>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 16043 strings out of 467440
- 323241 string characters out of 5407571
- 726264 words of memory out of 5000000
- 45065 multiletter control sequences out of 15000+600000
- 645186 words of font info for 85 fonts, out of 8000000 for 9000
+ 16085 strings out of 467440
+ 324603 string characters out of 5407571
+ 726374 words of memory out of 5000000
+ 45106 multiletter control sequences out of 15000+600000
+ 645872 words of font info for 86 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  92i,13n,94p,670b,863s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\andre\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx
-0900.pk> <C:\Users\andre\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi60
-0\ecbx1000.pk> <C:\Users\andre\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec
-/dpi600\tcrm1000.pk> <C:\Users\andre\AppData\Local\MiKTeX\fonts/pk/ljfour/jknap
-pen/ec/dpi600\ecrm1000.pk> <C:\Users\andre\AppData\Local\MiKTeX\fonts/pk/ljfour
-/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\andre\AppData\Local\MiKTeX\fonts/pk/
-ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\andre\AppData\Local\MiKTeX\fon
-ts/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk> <C:\Users\andre\AppData\Local\MiKT
-eX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\andre\AppData\Loca
-l\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0900.pk><C:/Users/andre/AppData
-/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/andr
-e/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Us
-ers/andre/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pf
-b><C:/Users/andre/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
-cmr10.pfb><C:/Users/andre/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsf
-onts/cm/cmr12.pfb><C:/Users/andre/AppData/Local/Programs/MiKTeX/fonts/type1/pub
-lic/amsfonts/cm/cmr6.pfb><C:/Users/andre/AppData/Local/Programs/MiKTeX/fonts/ty
-pe1/public/amsfonts/cm/cmr9.pfb><C:/Users/andre/AppData/Local/Programs/MiKTeX/f
-onts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/andre/AppData/Local/Programs
-/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/andre/AppData/Local/
-Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb>
-Output written on Datasheet_AMP.pdf (4 pages, 439064 bytes).
+ <C:\Users\andre\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti
+1000.pk> <C:\Users\andre\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi60
+0\ecbx0900.pk> <C:\Users\andre\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec
+/dpi600\ecbx1000.pk> <C:\Users\andre\AppData\Local\MiKTeX\fonts/pk/ljfour/jknap
+pen/ec/dpi600\tcrm1000.pk> <C:\Users\andre\AppData\Local\MiKTeX\fonts/pk/ljfour
+/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\andre\AppData\Local\MiKTeX\fonts/pk/
+ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\andre\AppData\Local\MiKTeX\fon
+ts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\andre\AppData\Local\MiKT
+eX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk> <C:\Users\andre\AppData\Loca
+l\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\andre\AppDat
+a\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0900.pk><C:/Users/andre/A
+ppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/User
+s/andre/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb>
+<C:/Users/andre/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cm
+mi9.pfb><C:/Users/andre/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
+ts/cm/cmr10.pfb><C:/Users/andre/AppData/Local/Programs/MiKTeX/fonts/type1/publi
+c/amsfonts/cm/cmr12.pfb><C:/Users/andre/AppData/Local/Programs/MiKTeX/fonts/typ
+e1/public/amsfonts/cm/cmr6.pfb><C:/Users/andre/AppData/Local/Programs/MiKTeX/fo
+nts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/andre/AppData/Local/Programs/Mi
+KTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/andre/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/andre/AppData/L
+ocal/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/andre/A
+ppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users
+/andre/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb>
+Output written on Datasheet_AMP.pdf (6 pages, 921647 bytes).
 PDF statistics:
- 414 PDF objects out of 1000 (max. 8388607)
+ 462 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 18 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 43 words of extra memory for PDF output out of 10000 (max. 10000000)
 

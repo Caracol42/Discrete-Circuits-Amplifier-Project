@@ -319,7 +319,7 @@ Zobel Capacitor &100 nF &Forms the Zobel stabilization network with the 10 $\Ome
 
 \multicolumn{3}{l}{\textbf{Load}} \\
 \hline
-Loudspeaker &8 $\Omega$, 30 W &Nominal audio output load \\
+Loudspeaker &8 $\Omega$, 20 W &Nominal audio output load \\
 \hline
 \caption{Main amplifier components organized by functional stage of the device}
 \label{tab:component_summary}
@@ -331,7 +331,6 @@ Loudspeaker &8 $\Omega$, 30 W &Nominal audio output load \\
 % GENERAL SYSTEM ELECTRICAL SPECIFICATIONS
 % =========================================================
 \datasheetsection{Electrical Specifications}
-
 \begin{table}[htbp]
 \centering
 \small
@@ -342,15 +341,15 @@ Loudspeaker &8 $\Omega$, 30 W &Nominal audio output load \\
 \textbf{Parameter} & \textbf{Value} & \textbf{Unit} \\
 \hline
 Supply voltage & $\pm24$ & V \\
-Current Requiered & $-$ & A \\
-Power Consumption & $-$ & W \\
+Current Requiered & 1.5 & A \\
+Max Power Consumption &  34 & W \\
 RMS input voltage &  $1$--$2$ & V$_{\mathrm{RMS}}$ \\
 Max RMS output voltage & 12.65 & V$_{\mathrm{RMS}}$ \\
 Max RMS output current & 1.58 & A$_{\mathrm{RMS}}$ \\
 Frecuency Range & $40$--$20k$ & Hz \\
 Total harmonic distortion (THD) at 1 kHz & $0.88$ & \% \\
-Reference output power     & 20 & W \\
-Power efficiency & $-$ & \% \\
+Max output power     & 20 & W \\
+Power efficiency & 59 & \% \\
 Nominal load resistance    & 8 & $\Omega$ \\
 \hline
 \end{tabular}
@@ -358,33 +357,9 @@ Nominal load resistance    & 8 & $\Omega$ \\
 \end{table}
 
 % =========================================================
-\datasheetsubsection{Voltage Amplification Stage}
-Two IRF530 transistors amplify the preamplifier signal. The IRF9540
-acts as the load for the second IRF530. An output capacitor blocks
-the DC bias while passing the audio signal to the Class AB stage.
-The design target is 20~V peak for a 2~V RMS input.
-
-\begin{center}
-\small
-\begin{tabular}{lrc}
-\hline
-\textbf{Stage characteristic} & \textbf{Value} & \textbf{Unit} \\
-\hline
-Supply rails & $\pm24$ & V \\
-Test load & 43 & k$\Omega$ \\
-Small-signal gain near 20 Hz & 6.930 & V/V \\
-Small-signal gain near 1 kHz & 7.118 & V/V \\
-Peak-to-peak output at 1 kHz & 39.975 & V \\
-Output fundamental at 1 kHz & 20.112 & V peak \\
-Stage THD at 1 kHz (through harmonic 9) & 1.183 & \% \\
-\hline
-\end{tabular}
-\end{center}
-
 % POWER DISIPATION & THERMAL - SPECIFICATIONS
 % =========================================================
 \datasheetsection{Power and Thermal Characteristics}
-
 \begin{table}[htbp]
 \centering
 \small
@@ -428,32 +403,86 @@ the onsemi IRF530/D and Vishay IRF9540 (document 91078) datasheets.}
 % PERFORMANCE VERIFICATION
 % ==========================================
 \datasheetsection{13. Performance Verification}
+\subsection{Simulation Results}
+The following plots summarize the main performance verification results obtained from the Multisim simulations and processed in MATLAB. Unless
+otherwise specified, the tests were performed under the following conditions:
 
-The documented electrical results
-were obtained through circuit simulation.
+Unless otherwise specified, all measurements were performed under the following conditions: $T_{\mathrm{amb}} = 25\,^{\circ}\mathrm{C}$ and $V_{\mathrm{Supply}} = \pm 24\,\mathrm{V}$.
 
-The Class AB power-stage reference
-simulation used a 10 kHz input signal
-and an 8 $\Omega$ load.
+\textit{All reported values are nominal reference values and may vary with ambient conditions, component tolerances, thermal effects, supply variations, and test conditions.}
 
-The recorded average output power
-was 22.8 W.
+% ------------------------------------------------------------
+% Frequency Response
+% ------------------------------------------------------------
 
-In the standalone voltage-stage simulation, a 2~V RMS sine wave at
-1~kHz produced peaks of $+19.919$~V and $-20.056$~V across the
-43~k$\Omega$ test load. The 39.975~V peak-to-peak output corresponds
-to a gain of 7.07~V/V. Fourier analysis of the same output gave
-1.183\% total harmonic distortion through the ninth harmonic.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.82\textwidth]
+    {fig/01_Frequency_Response.png}
+    \caption{Frequency response of the complete amplifier. The plot shows
+    the voltage-gain magnitude as a function of frequency.}
+    \label{fig:frequency_response_matlab}
+\end{figure}
 
-These results correspond to
-individual stage evaluations.
+% ------------------------------------------------------------
+% Gain vs Volume
+% ------------------------------------------------------------
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.82\textwidth]
+    {fig/02_Gain_vs_Volume.png}
+    \caption{Voltage gain as a function of the volume-control position at
+    a test frequency of $1~\mathrm{kHz}$.}
+    \label{fig:gain_vs_volume_matlab}
+\end{figure}
+
+% ------------------------------------------------------------
+% THD vs Volume
+% ------------------------------------------------------------
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.82\textwidth]
+    {fig/03_THD_vs_Volume.png}
+    \caption{Total harmonic distortion (THD) as a function of the
+    volume-control position at $1~\mathrm{kHz}$.}
+    \label{fig:thd_vs_volume_matlab}
+\end{figure}
+
+% ------------------------------------------------------------
+% THD vs Output Power
+% ------------------------------------------------------------
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.82\textwidth]
+    {fig/04_THD_vs_Output_Power.png}
+    \caption{Total harmonic distortion (THD) as a function of the output
+    power delivered to the $8~\Omega$ load at $1~\mathrm{kHz}$.}
+    \label{fig:thd_vs_power_matlab}
+\end{figure}
+
+% ------------------------------------------------------------
+% SNR vs Output Power
+% ------------------------------------------------------------
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.82\textwidth]
+    {fig/05_SNR_vs_Output_Power.png}
+    \caption{Signal-to-noise ratio (SNR) as a function of the amplifier
+    output power at $1~\mathrm{kHz}$.}
+    \label{fig:snr_vs_power_matlab}
+\end{figure}
+
+
 
 
 % ==========================================
 % DOCUMENT INFORMATION
 % ==========================================
 \datasheetsection{14. Document Information}
-
 \begin{tabular}{ll}
 \hline
 Developer & Analog One\\
@@ -469,17 +498,12 @@ Document & Technical Datasheet\\
 Status & Design and Simulation\\
 \hline
 \end{tabular}
-
 \vspace{0.8cm}
-
 \begin{center}
-
 \textcolor{datasheetblue}{
 \textbf{
 ANALOG ONE -- AUDIO AMPLIFICATION SYSTEM
-}
-}
-
+}}
 \end{center}
 \FloatBarrier
 \end{document}
